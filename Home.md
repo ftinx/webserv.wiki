@@ -1,7 +1,10 @@
 Welcome to the webserv wiki!
  
 
-## 일정
+<details>
+<summary>  일정 (눌러서 내용보기) </summary>
+<div markdown="1">
+<br>
 
 | 　　　　　　구분| 　　　　　　주제|     마감     |     일정     |
 |:----|:----|:---:|:---:|
@@ -13,6 +16,9 @@ Welcome to the webserv wiki!
 | [**__**]() || __1__ ||
 || 1. _ |||
 ||||
+
+</div>
+</details>
 
 ## Official reference (RFC)
 
