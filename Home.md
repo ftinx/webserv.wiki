@@ -1,6 +1,18 @@
 Welcome to the webserv wiki!
+ 
 
-[[열혈강의] TCP/IP 소켓 프로그래밍](https://www.youtube.com/watch?v=p3giFcDeCjE&list=PL7mmuO705dG265DxvC-oZgKViaRGt2-eS&index=1)  
+## 일정
+
+| 　　　　　　구분| 　　　　　　주제|     마감     |     일정     |
+|:----|:----|:---:|:---:|
+| [**[열혈강의] TCP/IP 소켓 프로그래밍**](https://www.youtube.com/watch?v=p3giFcDeCjE&list=PL7mmuO705dG265DxvC-oZgKViaRGt2-eS&index=1)  || __02/03__ ||
+|| 1단원 ~ 13단원 || __02/01__ |
+|| 13단원 ~ 26단원 || __02/02__ |
+|| 26단원 ~ 39단원  || __02/03__ |
+||||
+| [**__**]() || __1__ ||
+|| 1. _ |||
+||||
 
 ## Official reference (RFC)
 
