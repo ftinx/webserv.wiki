@@ -1,7 +1,5 @@
 Welcome to the webserv wiki!
 
-## Study
-
 [[열혈강의] TCP/IP 소켓 프로그래밍](https://www.youtube.com/watch?v=p3giFcDeCjE&list=PL7mmuO705dG265DxvC-oZgKViaRGt2-eS&index=1)  
 
 ## Official reference (RFC)
