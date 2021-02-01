@@ -1,6 +1,6 @@
 Welcome to the webserv wiki!
 
-## RFC
+## Official reference (RFC)
 
 #### HTTP 1.1
 [HTTP/1.1 (RFC 2616)](https://www.rfc-editor.org/rfc/rfc2616.html)  
