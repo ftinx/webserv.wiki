@@ -2,7 +2,7 @@ Welcome to the webserv wiki!
  
 
 <details>
-<summary>  일정 (눌러서 내용보기) </summary>
+<summary>  스터디 계획 (눌러서 내용보기) </summary>
 <div markdown="1">
 <br>
 
