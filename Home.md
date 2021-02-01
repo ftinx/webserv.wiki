@@ -1,5 +1,11 @@
 Welcome to the webserv wiki!
  
+<br>
+
+✨ 다음 회의까지 목표
+- [열혈강의] TCP/IP 소켓 프로그래밍 강의 듣기
+
+<br>
 
 <details>
 <summary>  스터디 계획 (눌러서 내용보기) </summary>
