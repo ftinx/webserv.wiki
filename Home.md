@@ -26,7 +26,7 @@ Welcome to the webserv wiki!
 </div>
 </details>
 
-## Official reference (RFC)
+## official reference (RFC)
 
 #### HTTP 1.1
 [HTTP/1.1 (RFC 2616)](https://www.rfc-editor.org/rfc/rfc2616.html)  
