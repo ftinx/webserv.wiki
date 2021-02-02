@@ -43,4 +43,9 @@ Welcome to the webserv wiki!
 [HTTP/2 : Header Compression (RFC 7241)](https://www.rfc-editor.org/rfc/rfc7541.html)  
 [FTP (RFC 959)](https://www.rfc-editor.org/rfc/rfc959.html)  
 
+#### Datagram
+[RFC 1594](https://tools.ietf.org/html/rfc1594)  
+[User Datagram Protocol (RFC 768)](https://tools.ietf.org/html/rfc768)  
+
+
 ## reference
