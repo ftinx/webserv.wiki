@@ -19,12 +19,15 @@ Welcome to the webserv wiki!
 || 13 ~ 26 || __02/02__ |
 || 26 ~ 39 || __02/03__ |
 ||||
-| [**RFC 7230**]() || __02/08__ ||
-| [**RFC 7230**]() || __02/09__ ||
+| [**RFC 7230**](https://tools.ietf.org/html/rfc7230) || __02/08__ ||
+| [**RFC 7231**](https://tools.ietf.org/html/rfc7231) || __02/09__ ||
+| [**RFC 7231**](https://tools.ietf.org/html/rfc7232) || __02/10__ ||
 ||||
 
 </div>
 </details>
+
+### 스터디
 
 #### RFC 7230
 
