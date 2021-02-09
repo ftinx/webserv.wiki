@@ -21,7 +21,7 @@ Welcome to the webserv wiki!
 ||||
 | [**RFC 7230**](https://tools.ietf.org/html/rfc7230) || __02/08__ ||
 | [**RFC 7231**](https://tools.ietf.org/html/rfc7231) || __02/09__ ||
-| [**RFC 7231**](https://tools.ietf.org/html/rfc7232) || __02/10__ ||
+| [**RFC 7231**](https://tools.ietf.org/html/rfc7232) || __02/11__ ||
 ||||
 
 </div>
