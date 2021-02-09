@@ -31,10 +31,12 @@ Welcome to the webserv wiki!
 
 #### RFC 7230
 
+[RFC 7230 summary_holee](https://hochan049.gitbook.io/cs-interview/web/rfc-7320)
 [RFC 7230 quiz_holee](https://hochan049.gitbook.io/cs-interview/web/rfc-7320/quiz)
 
 #### RFC 7231
 
+[RFC 7231 summary_holee](https://hochan049.gitbook.io/cs-interview/web/rfc-7321)
 [RFC 7231 quiz_holee](https://hochan049.gitbook.io/cs-interview/web/rfc-7321-http-1.1/quiz)
 
 ## official reference (RFC)
