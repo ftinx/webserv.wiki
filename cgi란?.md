@@ -12,11 +12,11 @@ cgi도 웹에서 http를 통해 동작하므로 http와 동일한 절차(접속-
 
 웹서버는 요청된 url 이 어떤 종류의 파일(ssi, cgi, perl)인지 분석하고, **cgi 프로그램일 경우 요청 헤더에 포함된 상태정보를 환경변수(QUERY_STRING, CONTENT_LENGHT 등등)로 설정하고 나서 cgi 프로그램을 실행**시키게 된다.
 
-그러면 cgi 프로그램은 다른 서비스를 이용하기 위해 다른 프로그램을 또다시 호출하거나, **직접 처리를 한 다음 사용자에게 보여줄 문서를 표준 출력으로 보내게 된다**. 이것을 받은 서버는 다시 클라이언트 쪽으로 네트워크를 통해 결과를 전송하게 된다.
+그러면 cgi 프로그램은 다른 서비스를 이용하기 위해 다른 프로그램을 또다시 호출하거나, **직접 처리를 한 다음 사용자에게 보여줄 문서를 표준 출력으로 보내게 된다**. 이것을 받은 서버는 다시 클라이언트 쪽으로 네트워크를 통해 결과를 전송하게 된다.  
 
 
 
->:heavy_exclamation_mark: cgi는 서브젝트에서 제공합니다. cgi_tester 실행파일이 cgi 스크립트입니다. 따라서 아래의 형식과 에러에 관한 내용은 모두 제공된 cgi 가 처리해줄 것으로 기대하고 간단히만 읽고 넘어갑시다.
+>:heavy_exclamation_mark: cgi는 서브젝트에서 제공합니다. cgi_tester 실행파일이 cgi 스크립트입니다. 따라서 아래의 형식과 에러에 관한 내용은 모두 제공된 cgi 가 처리해줄 것으로 기대하고 간단히만 읽고 넘어갑시다.  
 
 
 
@@ -33,9 +33,9 @@ Content-Type은 일반 텍스트 파일인 경우는 `text/html`, html 문서일
   - 데이터 파일 666
   - 읽기/쓰기용 디렉토리 777
 - cgi 출력 형식은 표준을 따른다(위에서 이미 기술)
-- web에서 실행
+- web에서 실행  
 
-
+  
 
 
 
@@ -43,7 +43,7 @@ Content-Type은 일반 텍스트 파일인 경우는 `text/html`, html 문서일
 
 웹서버에서 cgi로, cgi 프로그램에서 웹서버로 서로 통신하는 방법이 마련돼있어야 한다. 우선 cgi 입력은 크게 세가지 방법을 통해 이뤄진다.
 
-
+  
 
 #### 환경변수
 
@@ -80,7 +80,7 @@ Request specific variables:
 -  Variables passed by user agent (HTTP_ACCEPT, HTTP_ACCEPT_LANGUAGE, HTTP_USER_AGENT, HTTP_COOKIE and possibly others) contain values of corresponding HTTP headers and therefore have the same sense.
 
 
-
+  
 #### 표준입력
 
 입력 폼에서 post 를 사용했을 경우에는 표준입력으로 데이터가 전달된다. 서버가 데이터 끝에 eof 심볼을 삽입하지 않을 수도 있기 때문에, 환경변수 CONTENT_LENGTH를 읽어들여 그 값만큼 데이터를 읽어들여야 한다.
@@ -90,7 +90,7 @@ Request specific variables:
 > :link: [먼저 진행한 팀의 아름다운 정리에 감사를...!](https://github.com/get-Pork-Belly/Webserv/wiki/CGI%EC%99%80-%ED%8C%8C%EC%9D%B4%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B3%A0-dup) 
 
 
-
+  
 #### 명령행
 
 isindex를 사용한 경우 명령행의 매개변수로 인자를 넘겨받을 수 있다. 명령행이 사용된 것을 알아내기 위해서는 클라이언트로부터 전달된 데이터에 인코딩이 되지 않은 '='를 찾으면 된다.
@@ -99,8 +99,8 @@ isindex를 사용한 경우 명령행의 매개변수로 인자를 넘겨받을 
 
 
 
-
-
+  
+  
 ## 출력
 
 cgi 프로그램의 출력은
@@ -114,7 +114,7 @@ cgi 프로그램의 출력은 반드시 content-type, location, status-line 중 
 이러한 헤더에 이어 빈줄이 하나 삽입돼야 하며, 그렇지 않으면 500에러를 발생한다.
 
 
-
+  
 #### Content-Type: 리턴될 문서의 MIME 타입
 
 MIME 타입 중 하나를 Content-type 헤더를 이용해 출력한다.
@@ -122,7 +122,7 @@ MIME 타입 중 하나를 Content-type 헤더를 이용해 출력한다.
 - `Content-Type:` Content-Type 과 콜론 사이에 공백이 존재해선 안된다
 
 
-
+  
 #### Location: 리턴될 문서의 URL
 
 웹 서버는 이 헤더를 만나면, 헤더 값이 절대경로면 문서를 직접 돌려준다.
@@ -130,7 +130,7 @@ MIME 타입 중 하나를 Content-type 헤더를 이용해 출력한다.
 완전한 URL일 경우에는 클라이언트에 리다이렉트를 보내준다. 리다이렉트를 하는 경우 3xx번대 상태코드를 전송한다.
 
 
-
+  
 #### Status Line
 
 일반적으로는 cgi 프로그램을 수행할 때, 서버는 cgi 프로그램의 출력에 추가 헤더와 상태 정보를 덧붙여 클라이언트에 전송한다. 
