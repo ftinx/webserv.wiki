@@ -49,7 +49,7 @@ Content-Type은 일반 텍스트 파일인 경우는 `text/html`, html 문서일
 
 form 태그에서 method를 get으로 하거나 isindex 태그를 사용하는 경우, cgi 입력은 환경변수로부터 받아들여진다.
 
-> :heavy_exclamation_mark: 요청헤더에 포함된 상태정보, 쿼리문 등을 파싱해 환경변수로 저장합니다.
+> :heavy_exclamation_mark: 웹서버.conf 파일에서 서버 관련 환경변수를, 요청 메세지에서 요청 관련 환경변수를 받아옵니다. 
 
 
 
